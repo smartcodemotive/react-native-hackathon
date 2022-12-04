@@ -63,3 +63,4 @@ node_modules
 # Project Files 
 /ios/exports.xcodeproj
 /ios/esports.xcworkspace/xcuserdata/apple.xcuserdatad/UserInterfaceState.xcuserstate
+config.bat
